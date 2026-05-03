@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>surplus food donation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="navbar">
+        <h1>Surplus Food Donation</h1>
+         </div>
+    </div>
+    <center>
+     <div class="head"><h2>"Donate Food & Help Us Fight Hunger"</h2></div>
+     <marquee style="color: goldenrod;"><h3>"Your food donation can make a difference in the lives of families in need. Every meal matters."</h3></marquee>
+    </center>
+    <div class="containers">
+    <form action="submit_donation.php" method="POST">
+        <div class="input-box">
+        <label for="name">  donar Name</label>
+        <input type="text" class="input-boxs" name="name" placeholder="enter your name">
+        <label for="phone">phone</label>
+        <input type="number" class="input-boxs" name="phone" placeholder="enter your ph.no">
+        <label for="email">email</label>
+        <input type="text" class="input-boxs" name="email" placeholder="enter your valid email">
+        <label for="address">address</label>
+        <input type="text" class="input-boxs" name="address" placeholder="enter your location"><br>
+        <label for="food">Type of Food</label><br>
+        <input type="text" class="input-boxs" name="type" placeholder="enter type of food"><br>
+        <label for="quantity">  Quantity of Food</label><br>       
+ <input type="quantity" class="input-boxs" name="quantity" placeholder="enter the quantity"><br><br>
+        <div style="display: flex; gap:10px">
+            <label for="date">preferred date</label>
+            <input type= "date" class="input-boxes" name="preferred_date">
+            <label for="time">preferred time</label>
+            <input type= "time" class="input-boxes" name="preferred_time">
+            </div>
+        <button style="background-color: lightseagreen;" class="btn"><h2>Support Now</h2></button><br><br>
+        </div>
+</form>
+        </div>
+    </body>
+</html>

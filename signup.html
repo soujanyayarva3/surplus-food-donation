@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>surplus food donation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="navbar">
+        <h1>Surplus Food Donation</h1>
+        <div class="navbar-links">
+         <p class="navbar-link"><a href="home.html"><h2>HOME</h2></a></p>
+         <p class="navbar-link"><a href="ngo.html"><h2>NGO'S</h2></a></p>
+         <p class="navbar-link"><a href="volunteers.html"><h2>volunteer</h2></a></p>
+         </div>
+    </div>
+
+    <div class="container3">
+    <form action="volunteer_registration.php" method="POST">
+        <div class="input-box">
+        <label for="name"> Name</label>
+        <input type="text" class="input-boxs" name="name" placeholder="enter your name">
+        <label for="phone">phone</label>
+        <input type="number" class="input-boxs" name="number" placeholder="enter your ph.no">
+        <label for="email">email</label>
+        <input type="text" class="input-boxs" name="email" placeholder="enter your valid email">
+        <label for="password">password</label>
+        <input type="text" class="input-boxs" name="password" placeholder="enter the password">
+        <label for="address"> address</label>
+        <input type="text" class="input-boxs" name="address" placeholder="enter your location"><br>
+       <label for="language">Language Known</label><br>
+<input type="checkbox" name="language[]" value="Telugu"> Telugu<br>
+<input type="checkbox" name="language[]" value="English"> English<br>
+<input type="checkbox" name="language[]" value="Hindi"> Hindi<br>
+
+<label>Driving License</label><br>
+<input type="radio" name="license" value="yes"> Yes
+<input type="radio" name="license" value="no"> No
+
+        <button style="background-color: lightskyblue;" class="btn"><h2>Submit</h2></button><br><br>
+        </div>
+    </form>
+        </div>
+</body>
+</html>
